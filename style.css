@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: beige;
+    color: saddlebrown;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* Navbar */
+nav {
+    background-color: antiquewhite;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav h2 {
+    color: peru;
+}
+
+nav a {
+    color: saddlebrown;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav button {
+    background-color: tan;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* Hero Section */
+#home {
+    padding: 60px 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hero-text {
+    width: 40%;
+}
+
+.hero-text h1 {
+    color: peru;
+    font-size: 40px;
+}
+
+.hero-text h2 {
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.hero-text button {
+    background-color: tan;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+}
+
+#home img {
+    width: 400px;
+}
+
+/* Features */
+#features {
+    background-color: antiquewhite;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+#features h2 {
+    margin-bottom: 30px;
+    color: peru;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.feature-box {
+    background-color: floralwhite;
+    padding: 25px;
+    width: 30%;
+}
+
+.feature-box h3 {
+    color: peru;
+    margin-bottom: 10px;
+}
+
+/* Reviews */
+#reviews {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+#reviews h2 {
+    color: peru;
+    margin-bottom: 30px;
+}
+
+.reviews-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.review-box {
+    background-color: floralwhite;
+    padding: 20px;
+    width: 23%;
+    text-align: center;
+}
+
+.review-box img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+.review-box h3 {
+    color: peru;
+}
+
+.review-box p {
+    margin-bottom: 10px;
+}
+
+/* Related Products */
+#products {
+    background-color: antiquewhite;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+#products h2 {
+    color: peru;
+    margin-bottom: 30px;
+}
+
+.products-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.product-box {
+    background-color: floralwhite;
+    padding: 20px;
+    width: 23%;
+}
+
+.product-box img {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 15px;
+}
+
+.product-box h3 {
+    color: peru;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: tan;
+    padding: 30px;
+    text-align: center;
+}
+
+footer h2 {
+    color: saddlebrown;
+    margin-bottom: 10px;
+}
+
+footer h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.payment-methods {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.payment-methods img {
+    width: 65px;
+    margin: 10px;
+}
+.product-box img {
+    width: 150px;
+    height: 120px;
+}
+
+.payment-methods img {
+    width: 70px;
+    height: 40px;
+    margin: 10px;
+}
